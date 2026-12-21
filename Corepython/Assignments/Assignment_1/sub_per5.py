@@ -14,6 +14,3 @@ percentage=total/5
 print("total marks=",total)
 print("percentage=",percentage,"%")
 
-
-#Write a program to calculate area of rectangle based on length and breadth.
-
