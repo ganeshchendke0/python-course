@@ -11,3 +11,11 @@
         #block of code
 #function call
   #function_name(pl)
+
+
+#types:
+#1 Inbilt
+#2 User_defined fun
+  #2.1 function
+  #2.2 Recursive
+  #2.3 lambda
